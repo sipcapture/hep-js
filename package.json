@@ -38,5 +38,8 @@
   "dependencies": {
     "binary-parser": "^3.0.0",
     "mixin-deep": "^2.0.1"
+  },
+  "overrides": {
+    "minimatch": "11.0.10"
   }
 }
