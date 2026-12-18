@@ -40,6 +40,7 @@
     "mixin-deep": "^2.0.1"
   },
   "overrides": {
-    "minimatch": "11.0.10"
+    "minimatch": "11.0.10",
+    "glob": "14.0.6"
   }
 }
